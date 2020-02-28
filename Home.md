@@ -1,0 +1,1 @@
+The following instructions describe how to monitor and record temperature and humidity via IoT cloud. 
