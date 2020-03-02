@@ -12,14 +12,14 @@ Call up the URL palamoa.de in your browser. Then create a user account using the
 
 Fill in the fields, read and accept the privacy policy and then click on ''Konto eröffnen''  
 
-<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorial_2.png" alt="Palamoa Cloud" width="600">
+<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorialnew2.png" width="600">
 
 ***
 
 
 You will receive an email with a confirmation link to the email address you specified. Open the link to activate your account and complete the registration.  
 
-<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorial_3.png" alt="Palamoa Cloud" width="600">  
+<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorialnew3.png" alt="Palamoa Cloud" width="600">  
 
 ***
 
