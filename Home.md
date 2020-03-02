@@ -114,14 +114,14 @@ and given it the necessary permissions for execution, the script can be started 
 `./sensortest.py`  
 
 Now the Raspberry Pi sends every minute values for temperature and humidity to the cloud.  
-#Device einrichten
+#Setting up the device
 
 Click on the device that you created earlier. Here you should see the incoming JSON data that Raspberry Pi sends to Palamoa.
   
 <img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorial_8.png" alt="Palamoa Cloud" width="600">
 
 ***
-
+#Setting up the sensor
 
 
 Click on + Sensor to add a sensor.
