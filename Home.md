@@ -4,9 +4,9 @@ The following instructions describe how to monitor and record temperature and hu
   
 
 
-Call up the URL palamoa.de in your browser. Then create a user account using the button ''Registrieren''.  
+Call up the URL palamoa.de in your browser. Then create a user account using the button ''Register''.  
 
-<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorial_1.png" alt="Palamoa Cloud" width="600">
+<img src="http://sensors.egnite.de/wp-content/uploads/sites/4/2020/03/Palamoarpitutorial1_1.png" width="600">
 
 ***
 
